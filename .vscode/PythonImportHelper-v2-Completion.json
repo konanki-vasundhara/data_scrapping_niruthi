@@ -1,0 +1,426 @@
+[
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Query",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FileResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "COUNTRIES",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "CURRENT_YEAR",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "MIN_YEAR",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "DOWNLOAD_DIR",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "get_all_commodity_names",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "COMMODITIES",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "COMMODITIES",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "COUNTRIES",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "USDA_ATTRIBUTES",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "ATTRIBUTE_UNITS",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "DOWNLOAD_DIR",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "clean_commodity_name",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "download_category",
+        "importPath": "scraper",
+        "description": "scraper",
+        "isExtraImport": true,
+        "detail": "scraper",
+        "documentation": {}
+    },
+    {
+        "label": "download_commodities",
+        "importPath": "scraper",
+        "description": "scraper",
+        "isExtraImport": true,
+        "detail": "scraper",
+        "documentation": {}
+    },
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "random",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "random",
+        "description": "random",
+        "detail": "random",
+        "documentation": {}
+    },
+    {
+        "label": "get_commodities_by_category",
+        "kind": 2,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "def get_commodities_by_category(category: str) -> List[str]:\n    \"\"\"Get commodities for a specific category.\"\"\"\n    return COMMODITY_CATEGORIES.get(category.lower(), [])\ndef get_commodities_by_pattern(pattern: str) -> List[Dict]:\n    \"\"\"Get commodities matching a pattern.\"\"\"\n    pattern_lower = pattern.lower()\n    matching = []\n    for commodity in COMMODITIES:\n        if pattern_lower in commodity.lower():\n            # Find category for this commodity",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "get_commodities_by_pattern",
+        "kind": 2,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "def get_commodities_by_pattern(pattern: str) -> List[Dict]:\n    \"\"\"Get commodities matching a pattern.\"\"\"\n    pattern_lower = pattern.lower()\n    matching = []\n    for commodity in COMMODITIES:\n        if pattern_lower in commodity.lower():\n            # Find category for this commodity\n            category = None\n            for cat_name, cat_items in COMMODITY_CATEGORIES.items():\n                if commodity in cat_items:",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "get_all_commodity_names",
+        "kind": 2,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "def get_all_commodity_names() -> List[str]:\n    \"\"\"Get all commodity names.\"\"\"\n    return list(COMMODITIES.keys())\ndef clean_commodity_name(name: str) -> str:\n    \"\"\"Clean commodity name for safe filename usage.\"\"\"\n    # First, handle specific problematic characters\n    cleaned = name.strip()\n    # Replace & with 'and' (but only when not part of a word)\n    cleaned = re.sub(r'\\s*&\\s*', '_and_', cleaned)\n    # Replace other problematic characters with underscores",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "clean_commodity_name",
+        "kind": 2,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "def clean_commodity_name(name: str) -> str:\n    \"\"\"Clean commodity name for safe filename usage.\"\"\"\n    # First, handle specific problematic characters\n    cleaned = name.strip()\n    # Replace & with 'and' (but only when not part of a word)\n    cleaned = re.sub(r'\\s*&\\s*', '_and_', cleaned)\n    # Replace other problematic characters with underscores\n    cleaned = re.sub(r'[,\\/\\\\()]', '_', cleaned)\n    # Remove any remaining parentheses\n    cleaned = cleaned.replace('(', '_').replace(')', '_')",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "COMMODITY_CATEGORIES",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "COMMODITY_CATEGORIES = {\n    \"grains\": [\"Wheat\", \"Corn\", \"Rice, Milled\", \"Barley\", \"Oats\", \"Rye\", \"Millet\", \"Mixed Grain\", \"Sorghum\"],\n    \"oilseeds\": [\"Oilseed, Soybean\", \"Oilseed, Soybean (Local)\", \"Oilseed, Rapeseed\", \n                 \"Oilseed, Peanut\", \"Oilseed, Sunflowerseed\", \"Oilseed, Cottonseed\",\n                 \"Oilseed, Copra\", \"Oilseed, Palm Kernel\"],\n    \"meals\": [\"Meal, Soybean\", \"Meal, Soybean (Local)\", \"Meal, Rapeseed\", \"Meal, Peanut\",\n              \"Meal, Sunflowerseed\", \"Meal, Cottonseed\", \"Meal, Copra\", \"Meal, Palm Kernel\",\n              \"Meal, Fish\"],\n    \"oils\": [\"Oil, Soybean\", \"Oil, Soybean (Local)\", \"Oil, Rapeseed\", \"Oil, Peanut\",\n             \"Oil, Sunflowerseed\", \"Oil, Cottonseed\", \"Oil, Coconut\", \"Oil, Palm\",",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "COMMODITIES",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "COMMODITIES = {}\nfor category_items in COMMODITY_CATEGORIES.values():\n    for commodity in category_items:\n        COMMODITIES[commodity] = True\n# Country codes\nCOUNTRIES = {\n    \"US\": \"United States\",\n    \"IN\": \"India\",\n    \"CN\": \"China\",\n    \"BR\": \"Brazil\",",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "COUNTRIES",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "COUNTRIES = {\n    \"US\": \"United States\",\n    \"IN\": \"India\",\n    \"CN\": \"China\",\n    \"BR\": \"Brazil\",\n    \"AR\": \"Argentina\",\n    \"RU\": \"Russia\",\n    \"EU\": \"European Union\",\n    \"WORLD\": \"World Total\",\n    \"AU\": \"Australia\",",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "USDA_ATTRIBUTES",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "USDA_ATTRIBUTES = [\n    \"Area Harvested\",\n    \"Beginning Stocks\",\n    \"Production\",\n    \"Imports\",\n    \"Total Supply\",\n    \"Crush\",\n    \"Food Use Domestic\",\n    \"Feed Waste Domestic\",\n    \"Total Domestic\",",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "ATTRIBUTE_UNITS",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "ATTRIBUTE_UNITS = {\n    \"Area Harvested\": \"1000 HA\",\n    \"Beginning Stocks\": \"1000 MT\",\n    \"Production\": \"1000 MT\",\n    \"Imports\": \"1000 MT\",\n    \"Total Supply\": \"1000 MT\",\n    \"Crush\": \"1000 MT\",\n    \"Food Use Domestic\": \"1000 MT\",\n    \"Feed Waste Domestic\": \"1000 MT\",\n    \"Total Domestic\": \"1000 MT\",",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "DOWNLOAD_DIR",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "DOWNLOAD_DIR = \"downloads\"\n# Year constraints\nMIN_YEAR = 1960\nCURRENT_YEAR = 2026\ndef get_commodities_by_category(category: str) -> List[str]:\n    \"\"\"Get commodities for a specific category.\"\"\"\n    return COMMODITY_CATEGORIES.get(category.lower(), [])\ndef get_commodities_by_pattern(pattern: str) -> List[Dict]:\n    \"\"\"Get commodities matching a pattern.\"\"\"\n    pattern_lower = pattern.lower()",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "MIN_YEAR",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "MIN_YEAR = 1960\nCURRENT_YEAR = 2026\ndef get_commodities_by_category(category: str) -> List[str]:\n    \"\"\"Get commodities for a specific category.\"\"\"\n    return COMMODITY_CATEGORIES.get(category.lower(), [])\ndef get_commodities_by_pattern(pattern: str) -> List[Dict]:\n    \"\"\"Get commodities matching a pattern.\"\"\"\n    pattern_lower = pattern.lower()\n    matching = []\n    for commodity in COMMODITIES:",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "CURRENT_YEAR",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "CURRENT_YEAR = 2026\ndef get_commodities_by_category(category: str) -> List[str]:\n    \"\"\"Get commodities for a specific category.\"\"\"\n    return COMMODITY_CATEGORIES.get(category.lower(), [])\ndef get_commodities_by_pattern(pattern: str) -> List[Dict]:\n    \"\"\"Get commodities matching a pattern.\"\"\"\n    pattern_lower = pattern.lower()\n    matching = []\n    for commodity in COMMODITIES:\n        if pattern_lower in commodity.lower():",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "clean_old_files",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def clean_old_files(days_old: int = 1):\n    \"\"\"Clean files older than specified days.\"\"\"\n    try:\n        if not os.path.exists(DOWNLOAD_DIR):\n            os.makedirs(DOWNLOAD_DIR, exist_ok=True)\n            return\n        from datetime import timedelta\n        cutoff_time = datetime.now() - timedelta(days=days_old)\n        for filename in os.listdir(DOWNLOAD_DIR):\n            if filename.endswith('.csv'):",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "logger = logging.getLogger(__name__)\napp = FastAPI(\n    title=\"USDA PSD Data Extractor\",\n    description=\"Extract USDA Production, Supply and Distribution data\",\n    version=\"8.0.0\"\n)\ndef _count_csv_rows(file_path: str) -> int:\n    \"\"\"Count rows in CSV file.\"\"\"\n    try:\n        import csv",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "app = FastAPI(\n    title=\"USDA PSD Data Extractor\",\n    description=\"Extract USDA Production, Supply and Distribution data\",\n    version=\"8.0.0\"\n)\ndef _count_csv_rows(file_path: str) -> int:\n    \"\"\"Count rows in CSV file.\"\"\"\n    try:\n        import csv\n        with open(file_path, 'r', encoding='utf-8') as f:",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "USDAScraper",
+        "kind": 6,
+        "importPath": "scraper",
+        "description": "scraper",
+        "peekOfCode": "class USDAScraper:\n    \"\"\"Scrapes USDA PSD data\"\"\"\n    def __init__(self):\n        pass\n    def scrape_commodity_data(self, commodity_name: str, country: str, \n                             start_year: int, end_year: int) -> pd.DataFrame:\n        \"\"\"Scrape data for a single commodity\"\"\"\n        logger.info(f\"Scraping {commodity_name} - {country} ({start_year}-{end_year})\")\n        years = [f\"{year}/{year+1}\" for year in range(start_year, end_year + 1)]\n        columns = [\"Commodity\", \"Attribute\", \"Country\"] + years + [\"Unit Description\"]",
+        "detail": "scraper",
+        "documentation": {}
+    },
+    {
+        "label": "download_commodities",
+        "kind": 2,
+        "importPath": "scraper",
+        "description": "scraper",
+        "peekOfCode": "def download_commodities(commodity_names: List[str], \n                        country: str = \"WORLD\",\n                        start_year: int = 2015, \n                        end_year: int = 2026) -> List[Dict]:\n    \"\"\"Download data for specified commodities\"\"\"\n    if start_year > end_year:\n        raise ValueError(\"start_year must be <= end_year\")\n    scraper = USDAScraper()\n    return scraper.download_commodities(commodity_names, country, start_year, end_year)\ndef download_category(category: str, country: str = \"WORLD\",",
+        "detail": "scraper",
+        "documentation": {}
+    },
+    {
+        "label": "download_category",
+        "kind": 2,
+        "importPath": "scraper",
+        "description": "scraper",
+        "peekOfCode": "def download_category(category: str, country: str = \"WORLD\",\n                     start_year: int = 2015, end_year: int = 2026) -> str:\n    \"\"\"Download data for a commodity category\"\"\"\n    from config import get_commodities_by_category\n    if start_year > end_year:\n        raise ValueError(\"start_year must be <= end_year\")\n    commodity_names = get_commodities_by_category(category)\n    if not commodity_names:\n        raise ValueError(f\"No commodities found in category: {category}\")\n    scraper = USDAScraper()",
+        "detail": "scraper",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "scraper",
+        "description": "scraper",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nclass USDAScraper:\n    \"\"\"Scrapes USDA PSD data\"\"\"\n    def __init__(self):\n        pass\n    def scrape_commodity_data(self, commodity_name: str, country: str, \n                             start_year: int, end_year: int) -> pd.DataFrame:\n        \"\"\"Scrape data for a single commodity\"\"\"\n        logger.info(f\"Scraping {commodity_name} - {country} ({start_year}-{end_year})\")\n        years = [f\"{year}/{year+1}\" for year in range(start_year, end_year + 1)]",
+        "detail": "scraper",
+        "documentation": {}
+    }
+]
